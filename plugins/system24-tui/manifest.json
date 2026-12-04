@@ -1,0 +1,8 @@
+{
+  "name": "system24 TUI",
+  "description": "Makes Discord mobile look like refact0r's system24: square corners, square avatars and thin terminal-style borders on cards, inputs and bubbles. Pair with the system24 theme and the DM Mono font pack.",
+  "authors": [{ "name": "mobile port of system24 by refact0r", "id": "0" }],
+  "main": "index.js",
+  "hash": "system24-tui-0.1.0",
+  "vendetta": { "icon": "ic_settings" }
+}
